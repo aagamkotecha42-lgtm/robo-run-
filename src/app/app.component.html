@@ -1,0 +1,1049 @@
+<div class="main-view-container">
+  <router-outlet></router-outlet>
+</div>
+<igx-navbar class="top-nav-bar">
+  <igx-navbar-title class="navbar-content">
+    <div class="row-layout brand-container">
+      <igx-icon class="brand-icon">
+        precision_manufacturing
+      </igx-icon>
+      <h6 class="content_2">
+        RoboPrint Hub
+      </h6>
+    </div>
+    <button igxButton="flat" type="button" [routerLink]="[`/home`]" class="nav-btn-home">
+      Home
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="[`/shop`]" class="nav-btn-home">
+      Shop
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="[`/print-service`]" class="nav-btn-home">
+      Print Service
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="[`/cart`]" class="nav-btn-home">
+      Cart
+    </button>
+  </igx-navbar-title>
+  <button igxIconButton="flat" [routerLink]="[`/cart`]" class="nav-action-cart">
+    <igx-icon class="icon">
+      shopping_cart
+    </igx-icon>
+  </button>
+</igx-navbar>
+<div class="column-layout column-layout_1">
+  <div class="column-layout robo-run-header-section">
+    <div class="row-layout row-layout_1">
+      <div class="column-layout column-layout_2">
+        <div class="row-layout row-layout_2">
+          <igx-badge value="ROBO RUN INVENTORY" class="robo-run-inventory"></igx-badge>
+          <igx-badge type="info" value="12 ENGINEERING CATEGORIES" class="robo-run-inventory"></igx-badge>
+        </div>
+        <h3 class="content">
+          ROBO RUN – COMPLETE ROBOTICS ITEMS LIST
+        </h3>
+        <p class="ig-typography__body-2 text">
+          Comprehensive maker hardware checklist and parts directory covering microcontrollers, sensors, drive motors, power units, chassis mechanics, and autonomous AI modules.
+        </p>
+      </div>
+      <div class="row-layout row-layout_3">
+        <button igxButton="outlined" type="button" (click)="componentTechnicalSpecification.toggle()" class="quick-view-specs">
+          <igx-icon class="icon_1">
+            visibility
+          </igx-icon>
+          <span>Quick View Specs</span>
+        </button>
+        <button igxButton="contained" type="button" (click)="snackbar.toggle()" class="download-bom-checklist">
+          <igx-icon class="icon_2">
+            download
+          </igx-icon>
+          <span>Download BOM Checklist</span>
+        </button>
+      </div>
+    </div>
+    <div class="row-layout row-layout_4">
+      <igx-input-group type="search" class="search-hardware">
+        <igx-prefix>
+          <igx-icon class="icon_3">
+            search
+          </igx-icon>
+        </igx-prefix>
+        <input type="search" [(ngModel)]="value" placeholder="Search 160+ parts (e.g. Arduino UNO, LiDAR, ESP32, L298N, Servo)..." igxInput />
+        <label igxLabel>Search Hardware</label>
+      </igx-input-group>
+      <igx-select type="box" placeholder="Select Hardware Category" class="jump-to-category">
+        <igx-prefix>
+          <igx-icon class="icon_3">
+            category
+          </igx-icon>
+        </igx-prefix>
+        <igx-select-item value="all">
+          All 12 Categories
+        </igx-select-item>
+        <igx-select-item value="mcu">
+          1. Microcontrollers &amp; Boards
+        </igx-select-item>
+        <igx-select-item value="sensors">
+          2. Sensors &amp; Transducers
+        </igx-select-item>
+        <igx-select-item value="motors">
+          3. Motors &amp; Movement
+        </igx-select-item>
+        <igx-select-item value="drivers">
+          4. Motor Drivers &amp; ESCs
+        </igx-select-item>
+        <igx-select-item value="power">
+          5. Power Supply &amp; Batteries
+        </igx-select-item>
+        <igx-select-item value="displays">
+          6. LEDs &amp; Display Modules
+        </igx-select-item>
+        <igx-select-item value="comm">
+          7. Communication Modules
+        </igx-select-item>
+        <igx-select-item value="components">
+          8. Electronic Components
+        </igx-select-item>
+        <igx-select-item value="mechanical">
+          9. Mechanical &amp; Chassis
+        </igx-select-item>
+        <igx-select-item value="wiring">
+          10. Wiring &amp; Connections
+        </igx-select-item>
+        <igx-select-item value="tools">
+          11. Robotics Tools &amp; Lab
+        </igx-select-item>
+        <igx-select-item value="ai">
+          12. Advanced AI &amp; Vision
+        </igx-select-item>
+        <label igxLabel>Jump to Category</label>
+      </igx-select>
+      <igx-select type="box" placeholder="Sorting Order" class="sort-by">
+        <igx-prefix>
+          <igx-icon class="icon_3">
+            sort
+          </igx-icon>
+        </igx-prefix>
+        <igx-select-item value="popular">
+          Most Popular
+        </igx-select-item>
+        <igx-select-item value="category">
+          Category Sequence (1-12)
+        </igx-select-item>
+        <igx-select-item value="price_low">
+          Price: Low to High
+        </igx-select-item>
+        <igx-select-item value="price_high">
+          Price: High to Low
+        </igx-select-item>
+        <igx-select-item value="rating">
+          Highest Rated
+        </igx-select-item>
+        <label igxLabel>Sort By</label>
+      </igx-select>
+    </div>
+    <div class="row-layout row-layout_5">
+      <p class="ig-typography__caption text">
+        Featured Categories:
+      </p>
+      <igx-chip class="microcontrollers-6">
+        <igx-prefix>
+          <igx-icon class="icon_4">
+            memory
+          </igx-icon>
+        </igx-prefix>
+        Microcontrollers (6)
+      </igx-chip>
+      <igx-chip class="microcontrollers-6">
+        <igx-prefix>
+          <igx-icon class="icon_4">
+            sensors
+          </igx-icon>
+        </igx-prefix>
+        Sensors (25)
+      </igx-chip>
+      <igx-chip class="microcontrollers-6">
+        <igx-prefix>
+          <igx-icon class="icon_4">
+            toys
+          </igx-icon>
+        </igx-prefix>
+        Motors &amp; Motion (10)
+      </igx-chip>
+      <igx-chip class="microcontrollers-6">
+        <igx-prefix>
+          <igx-icon class="icon_4">
+            developer_board
+          </igx-icon>
+        </igx-prefix>
+        Drivers &amp; ESCs (8)
+      </igx-chip>
+      <igx-chip class="microcontrollers-6">
+        <igx-prefix>
+          <igx-icon class="icon_4">
+            battery_charging_full
+          </igx-icon>
+        </igx-prefix>
+        Power &amp; Batteries (12)
+      </igx-chip>
+      <igx-chip class="microcontrollers-6">
+        <igx-prefix>
+          <igx-icon class="icon_4">
+            desktop_windows
+          </igx-icon>
+        </igx-prefix>
+        Displays (13)
+      </igx-chip>
+      <igx-chip class="microcontrollers-6">
+        <igx-prefix>
+          <igx-icon class="icon_4">
+            smart_toy
+          </igx-icon>
+        </igx-prefix>
+        Advanced AI &amp; Vision (15)
+      </igx-chip>
+    </div>
+  </div>
+  <div class="column-layout robo-run-header-section">
+    <div class="column-layout column-layout_3">
+      <h3 class="content">
+        Robo Run Hardware Directory &amp; Category Checklist
+      </h3>
+      <p class="ig-typography__body-2 text">
+        Browse live component cards on the right or explore the complete 12-domain technical checklist on the left navigation panel.
+      </p>
+    </div>
+    <div class="row-layout row-layout_6">
+      <div class="column-layout column-layout_4">
+        <div class="row-layout row-layout_7">
+          <p class="ig-typography__subtitle-1 content">
+            12 Hardware Categories
+          </p>
+          <igx-badge type="info" value="160 Items" class="robo-run-inventory"></igx-badge>
+        </div>
+        <p class="ig-typography__caption text">
+          Expand any group to review verified parts checklist:
+        </p>
+        <igx-accordion class="accordion">
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. Arduino UNO
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. Arduino Nano
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. Arduino Mega
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. ESP32 Dev Module
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. ESP8266 NodeMCU
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. Raspberry Pi 4
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>1. Microcontrollers &amp; Boards</igx-expansion-panel-title>
+              <igx-expansion-panel-description>6 items: Arduino, ESP32, Pi</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. Ultrasonic Sensor (HC-SR04)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. IR Proximity Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. PIR Motion Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. Flame Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. LDR Light Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. Temperature Sensor (LM35/DS18B20)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  7. Humidity Sensor (DHT11/22)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  8. Soil Moisture Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  9. Gas Sensor (MQ Series)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  10. Smoke Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  11. Sound &amp; Decibel Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  12. Capacitive Touch Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  13. Raindrop Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  14. Water Level Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  15. Barometric Pressure Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  16. RFID Sensor (RC522)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  17. Optical Fingerprint Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  18. RGB Color Sensor (TCS3200)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  19. 3-Axis Accelerometer
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  20. Gyroscope Sensor (MPU6050)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  21. Magnetic Compass Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  22. Vibration Sensor (SW-420)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  23. Tilt Switch Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  24. Hall Effect Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  25. Heartbeat &amp; Pulse Sensor
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>2. Sensors</igx-expansion-panel-title>
+              <igx-expansion-panel-description>25 items: Ultrasonic, IR, IMU, etc.</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. Standard DC Motor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. Servo Motor (SG90 / MG996R)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. Stepper Motor (NEMA 17)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. High-Torque Geared Motor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. Brushless DC Motor (BLDC)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. Micro Coreless Motor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  7. Heavy-Duty Linear Actuator
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  8. Coin Vibration Motor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  9. Self-Locking Worm Gear Motor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  10. Precision Planetary Gear Motor
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>3. Motors &amp; Movement</igx-expansion-panel-title>
+              <igx-expansion-panel-description>10 items: DC, Servo, Stepper, etc.</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. L298N Dual H-Bridge Driver
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. L293D Motor Shield Module
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. TB6612FNG MOSFET Driver
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. BTS7960 43A High-Power Driver
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. A4988 Stepper Driver
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. DRV8825 Silent Stepper Driver
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  7. Electronic Speed Controller (ESC)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  8. PCA9685 16-Channel PWM Servo Controller
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>4. Motor Drivers &amp; Controllers</igx-expansion-panel-title>
+              <igx-expansion-panel-description>8 items: L298N, L293D, ESC</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. Rechargeable NiMH Battery
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. AA Battery Holder (2/4/6 Slot)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. 18650 Battery Holder &amp; Sled
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. Li-ion 11.1V Battery Pack
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. High-Discharge LiPo Battery (3S/4S)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. 5V Regulated Power Adapter
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  7. 12V 2A DC Power Adapter
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  8. LM2596 Step-Down Buck Converter
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  9. XL6009 Step-Up Boost Converter
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  10. 7805 Linear Voltage Regulator
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  11. 3S Battery Management System (BMS)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  12. Heavy-Duty Power Rocker Switch
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>5. Power Supply Items</igx-expansion-panel-title>
+              <igx-expansion-panel-description>12 items: LiPo, BMS, Converters</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. Red 5mm Diffused LED
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. Green 5mm Diffused LED
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. Blue 5mm Ultra-Bright LED
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. Common Cathode RGB LED
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. WS2812B Addressable LED Strip
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. 1-Digit 7-Segment Display
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  7. 16x2 I2C Alphanumeric LCD
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  8. 20x4 Backlit I2C LCD
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  9. 0.96 inch I2C OLED Display
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  10. 2.4 inch SPI Color TFT Display
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  11. MAX7219 8x8 LED Matrix
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  12. Mini Traffic Light LED Module
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  13. Cascaded Dot Matrix Display
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>6. LEDs &amp; Display Modules</igx-expansion-panel-title>
+              <igx-expansion-panel-description>13 items: OLED, LCD, Matrix</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. HC-05 Master/Slave Bluetooth
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. HC-06 Slave Bluetooth Module
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. ESP-01 Wi-Fi Module
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. ESP8266 IoT Transceiver
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. NRF24L01+ 2.4GHz Wireless
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. 433MHz RF Transmitter
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  7. 433MHz RF Receiver
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  8. SIM800L GSM/GPRS Cellular
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  9. NEO-6M GPS Receiver
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  10. SX1278 Long Range LoRa Module
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  11. XBee Zigbee Mesh Transceiver
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  12. PN532 NFC RFID Module
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>7. Communication Modules</igx-expansion-panel-title>
+              <igx-expansion-panel-description>12 items: Bluetooth, LoRa, RF</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. Carbon Film Resistors Kit
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. Electrolytic &amp; Ceramic Capacitors
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. NPN/PNP Transistors (2N2222/BC547)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. 1N4007 Rectifier Diodes
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. Zener Diodes Assortment
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. IRFZ44N Power MOSFETs
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  7. 555 Timer &amp; Op-Amp IC Chips
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  8. 10K Rotary Potentiometers
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  9. Tactile Momentary Push Buttons
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  10. Mini SPDT Toggle Switches
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  11. 5V Optocoupler Relay Modules
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  12. Active &amp; Passive Piezo Buzzers
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  13. 16MHz Crystal Oscillators
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  14. Fast-Blow Glass Fuses
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  15. JST-XH &amp; Berg Connectors
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>8. Electronic Components</igx-expansion-panel-title>
+              <igx-expansion-panel-description>15 items: Resistors, Relays, ICs</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. Acrylic / Aluminum Robot Chassis
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. High-Grip Rubber Robot Wheels
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. Omnidirectional Caster Wheels
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. Spur &amp; Bevel Plastic Gears Set
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. Timing Pulleys (GT2)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. Reinforced Timing Belts
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  7. Steel Linear Drive Shafts
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  8. Deep Groove Ball Bearings (608ZZ)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  9. M2/M3 Machine Screws
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  10. Hexagonal Nylon &amp; Metal Nuts
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  11. High-Tensile Chassis Bolts
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  12. 2020 T-Slot Aluminium Profiles
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  13. Laser-Cut Cast Acrylic Sheets
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  14. High-Density PVC Base Sheets
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  15. Multi-DOF Robotic Arm Brackets
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  16. Flexible Motor Shaft Couplings
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  17. Suspension Compression Springs
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  18. Articulated Joint Hinges
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>9. Building &amp; Mechanical Parts</igx-expansion-panel-title>
+              <igx-expansion-panel-description>18 items: Chassis, Gears, Brackets</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. Male-to-Male Jumper Wires
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. Male-to-Female Jumper Wires
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. Female-to-Female Jumper Wires
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. Multi-Conductor Ribbon Cables
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. Shielded USB Programming Cables
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. Crimp Dupont Pin Connectors
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  7. PCB Screw Terminals (5.08mm)
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  8. 830-Point Solderless Breadboards
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  9. Double-Sided Prototype PCB Boards
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  10. Adhesive Wire Cable Clips
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  11. DIN-Rail Terminal Blocks
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>10. Wiring &amp; Connection Items</igx-expansion-panel-title>
+              <igx-expansion-panel-description>11 items: Jumpers, Breadboards</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. True-RMS Digital Multimeter
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. Precision Screwdriver Set
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. Automatic Wire Stripper
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. Diagonal Micro Wire Cutter
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. Needle-Nose Assembly Pliers
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. Ratcheting Dupont Crimping Tool
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  7. Temperature-Controlled Soldering Station
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  8. Rosin-Core Lead-Free Solder Wire
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  9. Anti-Static Desoldering Pump
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  10. ESD Precision Tweezers Set
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  11. Helping Hands PCB Clamp Holder
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  12. UV-Rated Workshop Safety Glasses
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  13. Benchtop Solder Fume Extractor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  14. Rapid-Heating Hot Glue Gun
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>11. Robotics Tools</igx-expansion-panel-title>
+              <igx-expansion-panel-description>14 items: Soldering, Multimeter</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_5">
+                <p class="ig-typography__body-2 arduino-uno">
+                  1. Edge AI Neural Camera
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  2. ESP32-CAM Wi-Fi Video Module
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  3. Raspberry Pi Camera Module V2
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  4. 360-Degree LiDAR Scanner
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  5. Stereo Spatial Depth Camera
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  6. High-FPS Machine Vision Camera
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  7. NVIDIA Jetson Nano Developer Kit
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  8. Raspberry Pi Neural AI Accelerator
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  9. Offline Voice Recognition Module
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  10. APDS-9960 Gesture Recognition Sensor
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  11. Real-Time Kinematic GPS System
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  12. 9-DOF High-Precision IMU Module
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  13. Servo-Actuated Robotic Gripper
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  14. Optical Rotary Quadrature Encoder
+                </p>
+                <p class="ig-typography__body-2 arduino-uno">
+                  15. Thin-Film Force &amp; Pressure Sensor
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>12. Advanced Robotics &amp; AI Items</igx-expansion-panel-title>
+              <igx-expansion-panel-description>15 items: Jetson, LiDAR, AI Cam</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+        </igx-accordion>
+      </div>
+      <div class="column-layout column-layout_6">
+        <div class="row-layout row-layout_8">
+          <p class="arduino-uno">
+            Hardware Catalog Items (RoboticsItem)
+          </p>
+          <igx-badge type="success" value="Live Inventory Verified" class="robo-run-inventory"></igx-badge>
+        </div>
+        <div class="row-layout row-layout_9">
+          <igx-card class="card">
+            <igx-card-media height="200px">
+              <img src="{{imageUrl}}" alt="" class="image" />
+            </igx-card-media>
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                &#123;&#123;title&#125;&#125;
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                &#123;&#123;category&#125;&#125;
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_7">
+                <div class="row-layout row-layout_10">
+                  <div class="row-layout row-layout_11">
+                    <p class="text_1">
+                      $
+                    </p>
+                    <p class="content">
+                      &#123;&#123;price&#125;&#125;
+                    </p>
+                  </div>
+                  <div class="row-layout row-layout_12">
+                    <igx-icon class="icon_5">
+                      star
+                    </igx-icon>
+                    <p class="ig-typography__body-2 arduino-uno">
+                      &#123;&#123;rating&#125;&#125;
+                    </p>
+                  </div>
+                </div>
+                <div class="row-layout row-layout_13">
+                  <igx-chip class="microcontrollers-6">
+                    <igx-prefix>
+                      <igx-icon class="icon_4">
+                        precision_manufacturing
+                      </igx-icon>
+                    </igx-prefix>
+                    &#123;&#123;category&#125;&#125;
+                  </igx-chip>
+                  <igx-badge type="success" value="In Stock" class="robo-run-inventory"></igx-badge>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="outlined" type="button" (click)="componentTechnicalSpecification.toggle()" class="quick-view">
+                  <igx-icon class="icon_1">
+                    visibility
+                  </igx-icon>
+                  <span>Quick View</span>
+                </button>
+                <button igxButton="contained" type="button" (click)="snackbar.toggle()" class="add-to-bom">
+                  <igx-icon class="icon_2">
+                    playlist_add
+                  </igx-icon>
+                  <span>Add to BOM</span>
+                </button>
+              </ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="column-layout robo-run-project-architecture-section">
+    <div class="column-layout column-layout_3">
+      <h3 class="content">
+        Autonomous Robotics Architecture &amp; Bill of Materials
+      </h3>
+      <p class="ig-typography__body-2 text">
+        Standardized hardware integration tiers combining processing compute, sensory perception, drive motor actuators, and power safety management.
+      </p>
+    </div>
+    <div class="row-layout row-layout_14">
+      <div class="column-layout column-layout_8">
+        <div class="row-layout row-layout_15">
+          <igx-avatar shape="rounded" class="avatar">
+            <igx-icon class="icon_2">
+              memory
+            </igx-icon>
+          </igx-avatar>
+          <p class="ig-typography__subtitle-1 content">
+            1. Processing &amp; Control
+          </p>
+        </div>
+        <p class="ig-typography__body-2 text">
+          Core MCU &amp; SBC selection: Arduino Mega for real-time kinematics, ESP32 for telemetry, and Jetson Nano for edge AI vision.
+        </p>
+      </div>
+      <div class="column-layout column-layout_8">
+        <div class="row-layout row-layout_15">
+          <igx-avatar shape="rounded" class="avatar">
+            <igx-icon class="icon_2">
+              sensors
+            </igx-icon>
+          </igx-avatar>
+          <p class="ig-typography__subtitle-1 content">
+            2. Sensory Feedback
+          </p>
+        </div>
+        <p class="ig-typography__body-2 text">
+          Environment perception suite: 360-degree LiDAR, HC-SR04 ultrasonic array, MPU6050 6-DOF IMU, and infrared proximity sensors.
+        </p>
+      </div>
+      <div class="column-layout column-layout_8">
+        <div class="row-layout row-layout_15">
+          <igx-avatar shape="rounded" class="avatar">
+            <igx-icon class="icon_2">
+              toys
+            </igx-icon>
+          </igx-avatar>
+          <p class="ig-typography__subtitle-1 content">
+            3. Drive &amp; Movement
+          </p>
+        </div>
+        <p class="ig-typography__body-2 text">
+          Locomotion mechanics: high-torque geared DC motors, L298N/TB6612 drivers, MG996R metal-gear servos, and omni caster wheels.
+        </p>
+      </div>
+      <div class="column-layout column-layout_8">
+        <div class="row-layout row-layout_15">
+          <igx-avatar shape="rounded" class="avatar">
+            <igx-icon class="icon_2">
+              bolt
+            </igx-icon>
+          </igx-avatar>
+          <p class="ig-typography__subtitle-1 content">
+            4. Power &amp; Tooling
+          </p>
+        </div>
+        <p class="ig-typography__body-2 text">
+          Regulated energy supply: 3S 18650 Li-ion pack with BMS protection, dual LM2596 buck converters, and benchtop multimeter testing.
+        </p>
+      </div>
+    </div>
+    <div class="row-layout row-layout_16">
+      <div class="row-layout row-layout_17">
+        <igx-icon class="icon_6">
+          contact_mail
+        </igx-icon>
+        <div class="column-layout column-layout_9">
+          <p class="ig-typography__subtitle-1 content_2">
+            Custom Robotics Fabrication &amp; Student Kit Orders
+          </p>
+          <p class="ig-typography__body-2 content_2">
+            Need 3D printed custom chassis, specialized acrylic arm brackets, or bulk contest parts? Send files and BOM requirements to aagamkotecha42&#64;gmail.com.
+          </p>
+        </div>
+      </div>
+      <button igxButton="contained" type="button" (click)="snackbar.toggle()" class="download-complete-bom">
+        <igx-icon class="icon_7">
+          download
+        </igx-icon>
+        <span>Download Complete BOM</span>
+      </button>
+    </div>
+  </div>
+  <igx-dialog [closeOnOutsideSelect]="true" #componentTechnicalSpecification class="component-technical-specification">
+    <igx-dialog-title>
+      Component Technical Specification
+    </igx-dialog-title>
+    <ng-container>
+      <div class="column-layout column-layout_10">
+        <h6 class="content">
+          Robotics Component Engineering Profile
+        </h6>
+        <p class="ig-typography__body-2 text">
+          Detailed pinout configuration, operating voltage limits, interface protocols, and safety compliance for ROBO RUN verified components.
+        </p>
+        <div class="row-layout row-layout_18">
+          <igx-chip class="microcontrollers-6">
+            <igx-prefix>
+              <igx-icon class="icon_4">
+                bolt
+              </igx-icon>
+            </igx-prefix>
+            3.3V / 5.0V Logic Tolerant
+          </igx-chip>
+          <igx-chip class="microcontrollers-6">
+            <igx-prefix>
+              <igx-icon class="icon_4">
+                cable
+              </igx-icon>
+            </igx-prefix>
+            I2C / SPI / UART / PWM
+          </igx-chip>
+          <igx-chip class="microcontrollers-6">
+            <igx-prefix>
+              <igx-icon class="icon_8">
+                verified
+              </igx-icon>
+            </igx-prefix>
+            Tested with Arduino &amp; Pi
+          </igx-chip>
+        </div>
+        <p class="ig-typography__caption text">
+          All items meet international competition specifications (WRO, FIRST Robotics, RoboCup) with reverse-polarity protection and standard 2.54mm header pinouts.
+        </p>
+      </div>
+    </ng-container>
+    <igx-dialog-actions>
+      <button igxButton="outlined" type="button" (click)="componentTechnicalSpecification.toggle()" class="close">
+        Close
+      </button>
+      <button igxButton="contained" type="button" (click)="componentTechnicalSpecification.toggle()" class="add-to-bom">
+        Add to Active Build
+      </button>
+    </igx-dialog-actions>
+  </igx-dialog>
+  <igx-snackbar actionText="Dismiss" (clicked)="snackbar.toggle()" #snackbar class="snackbar">
+    Robotics hardware checklist and bill of materials downloaded successfully.
+  </igx-snackbar>
+</div>

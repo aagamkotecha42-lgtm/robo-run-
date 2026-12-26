@@ -1,0 +1,446 @@
+<div class="column-layout placeholder-print-service">
+  <div class="row-layout row-layout_1">
+    <div class="column-layout column-layout_1">
+      <div class="column-layout service-overview-and-direct-dispatch">
+        <igx-banner #banner class="banner">
+          <p>
+            Send CAD and STL files directly to aagamkotecha42&#64;gmail.com referencing your quote details.
+          </p>
+          <igx-banner-actions>
+            <button igxButton="flat" type="button" (click)="banner.toggle()" class="dismiss">
+              Dismiss
+            </button>
+          </igx-banner-actions>
+          <igx-icon class="icon">
+            email
+          </igx-icon>
+        </igx-banner>
+        <div class="row-layout row-layout_2">
+          <div class="column-layout column-layout_2">
+            <igx-chip class="chip">
+              <igx-prefix>
+                <igx-icon class="icon_1">
+                  cloud_upload
+                </igx-icon>
+              </igx-prefix>
+              Official Dispatch: aagamkotecha42&#64;gmail.com
+            </igx-chip>
+            <h3 class="content">
+              Precision 3D Printing &amp; Custom Fabrication Service
+            </h3>
+            <p class="text">
+              Turn your robotics parts, functional mechanism brackets, and custom DIY kit enclosures into high-precision prototypes. Configure your manufacturing parameters below, calculate your specifications, and transmit your 3D CAD files directly to our engineering desk.
+            </p>
+            <div class="row-layout row-layout_3">
+              <button igxButton="contained" type="button" (click)="banner.toggle()" class="dispatch-notice">
+                <igx-icon class="icon_2">
+                  info
+                </igx-icon>
+                <span>Dispatch Notice</span>
+              </button>
+              <igx-badge type="success" value="24h Rapid Slicing & Fab" class="h-rapid-slicing-fab"></igx-badge>
+            </div>
+          </div>
+          <div class="column-layout column-layout_3">
+            <img src="/assets/array-of-3d-printed-mechanical-78538a726e59.png" alt="" class="image" />
+          </div>
+        </div>
+        <div class="row-layout row-layout_4">
+          <igx-card class="accepted-file-formats">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="circle" class="avatar avatar_2">
+                  <igx-icon class="icon_3">
+                    description
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Accepted File Formats
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Ready for Slicing
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_4">
+                <p class="ig-typography__body-2 text">
+                  Supported 3D model formats: STL File, OBJ, STEP, and 3MF. Verify model manifold boundaries and orientation prior to email transmission.
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="accepted-file-formats">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="circle" class="avatar avatar_3">
+                  <igx-icon class="icon_3">
+                    view_in_ar
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Print Volume &amp; Resolution
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Max 350x350x400 mm
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_4">
+                <p class="ig-typography__body-2 text">
+                  Large build envelope supporting full robotics assemblies, drone chassis, and structural parts down to 0.12mm layer height with hardened steel nozzle.
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="accepted-file-formats">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="circle" class="avatar_1 avatar_1_1">
+                  <igx-icon class="icon_4">
+                    alternate_email
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Direct Inbox Dispatch
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                aagamkotecha42&#64;gmail.com
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_4">
+                <p class="ig-typography__body-2 text">
+                  Send files directly to aagamkotecha42&#64;gmail.com with your contact details. Slicing estimates and confirmation emails are issued promptly.
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+      <div class="column-layout print-specification-request-form">
+        <div class="column-layout column-layout_5">
+          <h5 class="content">
+            Print Specification Request Form
+          </h5>
+          <p class="ig-typography__body-2 text">
+            Define your required engineering filament, target infill density, layer height, and dimensional tolerances. Selected parameters automatically synchronize to the quotation summary below.
+          </p>
+        </div>
+        <div class="row-layout row-layout_5">
+          <div class="column-layout column-layout_6">
+            <igx-select type="border" [(ngModel)]="materialChoice" class="user-input">
+              <igx-prefix>
+                <igx-icon class="icon_5">
+                  layers
+                </igx-icon>
+              </igx-prefix>
+              <igx-select-item value="PLA">
+                PLA
+              </igx-select-item>
+              <igx-select-item value="ABS">
+                ABS
+              </igx-select-item>
+              <igx-select-item value="PETG">
+                PETG
+              </igx-select-item>
+              <igx-select-item value="Standard Resin">
+                Standard Resin
+              </igx-select-item>
+              <igx-select-item value="TPU Flexible">
+                TPU Flexible
+              </igx-select-item>
+              <label igxLabel>Filament / Resin Material</label>
+            </igx-select>
+            <igx-select type="border" [(ngModel)]="value" class="user-input">
+              <igx-prefix>
+                <igx-icon class="icon_5">
+                  line_weight
+                </igx-icon>
+              </igx-prefix>
+              <igx-select-item value="0.12mm (Ultra Fine)">
+                0.12mm (Ultra Fine)
+              </igx-select-item>
+              <igx-select-item value="0.16mm (Standard)">
+                0.16mm (Standard)
+              </igx-select-item>
+              <igx-select-item value="0.20mm (Draft)">
+                0.20mm (Draft)
+              </igx-select-item>
+              <igx-select-item value="0.28mm (Heavy Structural)">
+                0.28mm (Heavy Structural)
+              </igx-select-item>
+              <label igxLabel>Layer Height &amp; Resolution</label>
+            </igx-select>
+            <igx-select type="border" [(ngModel)]="value1" class="user-input">
+              <igx-prefix>
+                <igx-icon class="icon_5">
+                  tune
+                </igx-icon>
+              </igx-prefix>
+              <igx-select-item value="0.2mm Micro-Detail">
+                0.2mm Micro-Detail
+              </igx-select-item>
+              <igx-select-item value="0.4mm Standard">
+                0.4mm Standard
+              </igx-select-item>
+              <igx-select-item value="0.6mm Reinforced">
+                0.6mm Reinforced
+              </igx-select-item>
+              <igx-select-item value="0.8mm High-Speed">
+                0.8mm High-Speed
+              </igx-select-item>
+              <label igxLabel>Nozzle Aperture</label>
+            </igx-select>
+          </div>
+          <div class="column-layout column-layout_6">
+            <div class="column-layout column-layout_7">
+              <p class="ig-typography__body-2 infill-density-percentage">
+                Infill Density Percentage
+              </p>
+              <igx-slider [ngModel]="infillDensity" [minValue]="10" [maxValue]="100" [step]="5" [primaryTicks]="5" [secondaryTicks]="2" [secondaryTickLabels]="false" [showTicks]="true" [showTicks]="true" (ngModelChange)="infillDensity = $event" class="slider"></igx-slider>
+              <p class="ig-typography__caption text">
+                15-20% standard prototyping | 40-60% robotics gears and brackets | 100% solid mechanical components
+              </p>
+            </div>
+            <igx-select type="border" [(ngModel)]="value2" class="user-input">
+              <igx-prefix>
+                <igx-icon class="icon_5">
+                  palette
+                </igx-icon>
+              </igx-prefix>
+              <igx-select-item value="Matte Black">
+                Matte Black
+              </igx-select-item>
+              <igx-select-item value="Industrial Gray">
+                Industrial Gray
+              </igx-select-item>
+              <igx-select-item value="Signal White">
+                Signal White
+              </igx-select-item>
+              <igx-select-item value="Robotics Safety Orange">
+                Robotics Safety Orange
+              </igx-select-item>
+              <igx-select-item value="Natural Translucent">
+                Natural Translucent
+              </igx-select-item>
+              <label igxLabel>Component Color &amp; Finish</label>
+            </igx-select>
+          </div>
+        </div>
+        <div class="column-layout column-layout_7">
+          <igx-input-group type="border" class="model-dimensions-requirements">
+            <label igxLabel>Model Dimensions &amp; Requirements</label>
+            <textarea placeholder="Specify bounding box dimensions in mm (e.g., 140x95x60mm), critical bolt-hole tolerances (+/- 0.1mm), heat-set brass insert locations, or post-processing sanding requirements..." [(ngModel)]="projectDetails" igxInput></textarea>
+          </igx-input-group>
+        </div>
+        <div class="row-layout row-layout_6">
+          <p class="ig-typography__caption text">
+            All configurations are evaluated against FDM &amp; SLA build volume constraints before slicing.
+          </p>
+          <button igxButton="outlined" type="button" (click)="clickResetSpecifications()" class="reset-specifications">
+            <igx-icon class="icon_6">
+              restart_alt
+            </igx-icon>
+            <span>Reset Specifications</span>
+          </button>
+        </div>
+      </div>
+      <div class="column-layout service-overview-and-direct-dispatch">
+        <div class="column-layout column-layout_5">
+          <h5 class="content">
+            Quote Estimation Summary
+          </h5>
+          <p class="ig-typography__body-2 text">
+            Live verification of configured fabrication parameters and direct file dispatch instructions.
+          </p>
+        </div>
+        <div class="row-layout row-layout_7">
+          <div class="column-layout column-layout_8">
+            <div class="row-layout row-layout_8">
+              <p class="ig-typography__body-2 text">
+                Selected Material:
+              </p>
+              <p class="text_1">
+                {{ materialChoice }}
+              </p>
+            </div>
+            <div class="row-layout row-layout_8">
+              <p class="ig-typography__body-2 text">
+                Target Infill Density:
+              </p>
+              <div class="row-layout row-layout_9">
+                <p class="text_1">
+                  {{ infillDensity }}
+                </p>
+                <p class="text_1">
+                  %
+                </p>
+              </div>
+            </div>
+            <div class="column-layout column-layout_9">
+              <p class="ig-typography__body-2 text">
+                Design Requirements &amp; Dimensions:
+              </p>
+              <p class="ig-typography__body-2 content">
+                {{ projectDetails }}
+              </p>
+            </div>
+            <div class="row-layout row-layout_8">
+              <p class="ig-typography__body-2 text">
+                Estimated Slicing &amp; Fab Time:
+              </p>
+              <igx-badge type="info" value="1 - 2 Business Days" class="h-rapid-slicing-fab"></igx-badge>
+            </div>
+          </div>
+          <div class="column-layout column-layout_10">
+            <igx-card class="d-model-dispatch-instructions">
+              <igx-card-header>
+                <div igxCardThumbnail>
+                  <igx-avatar shape="circle" class="avatar_1 avatar_1_2">
+                    <igx-icon class="icon_4">
+                      send_and_archive
+                    </igx-icon>
+                  </igx-avatar>
+                </div>
+                <h3 igxCardHeaderTitle>
+                  3D Model Dispatch Instructions
+                </h3>
+                <h5 igxCardHeaderSubtitle>
+                  Send STL files to aagamkotecha42&#64;gmail.com
+                </h5>
+              </igx-card-header>
+              <igx-card-content>
+                <div class="column-layout column-layout_11">
+                  <p class="ig-typography__body-2 text">
+                    When you submit this request, your configured specifications are logged. Please forward your STL, OBJ, or STEP 3D CAD files via Gmail directly to:
+                  </p>
+                  <igx-chip class="aagamkotecha-4-2gmailcom">
+                    <igx-prefix>
+                      <igx-icon class="icon_7">
+                        mark_email_read
+                      </igx-icon>
+                    </igx-prefix>
+                    aagamkotecha42&#64;gmail.com
+                  </igx-chip>
+                  <p class="ig-typography__caption text">
+                    Ensure you include your First Name, Last Name, and Mobile Number in the email body for immediate manufacturing order association.
+                  </p>
+                </div>
+              </igx-card-content>
+              <igx-card-actions>
+                <ng-container igxStart></ng-container>
+                <ng-container igxEnd></ng-container>
+              </igx-card-actions>
+            </igx-card>
+          </div>
+        </div>
+        <div class="row-layout row-layout_10">
+          <button igxButton="outlined" type="button" [routerLink]="[`/shop`]" class="shop-ready-kits">
+            <igx-icon class="icon_8">
+              smart_toy
+            </igx-icon>
+            <span>Shop Ready Kits</span>
+          </button>
+          <button igxButton="contained" type="button" (click)="submit3DPrintRequestFileDispatch.toggle()" class="submit-print-request">
+            <igx-icon class="icon_9">
+              send
+            </igx-icon>
+            <span>Submit Print Request</span>
+          </button>
+        </div>
+      </div>
+      <igx-dialog [closeOnOutsideSelect]="true" #submit3DPrintRequestFileDispatch class="submit-3-d-print-request-file-dispatch">
+        <igx-dialog-title>
+          Submit 3D Print Request &amp; File Dispatch
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_12">
+            <p class="ig-typography__body-2 text">
+              Your configuration has been recorded. Please verify your contact information below, then send your 3D CAD (.STL, .OBJ, .STEP) models to our direct engineering queue:
+            </p>
+            <igx-chip class="aagamkotecha-4-2gmailcom">
+              <igx-prefix>
+                <igx-icon class="icon_1">
+                  email
+                </igx-icon>
+              </igx-prefix>
+              aagamkotecha42&#64;gmail.com
+            </igx-chip>
+            <div class="row-layout row-layout_11">
+              <igx-input-group type="border" class="first-name">
+                <input type="text" [(ngModel)]="value3" placeholder="e.g. Aagam" required="true" igxInput #igxInput="igxInput" />
+                <label igxLabel>First Name</label>
+                @if (!igxInput.isValid && igxInput.nativeElement.validity.valueMissing) {
+                  <igx-hint>This field is required</igx-hint>
+                }
+              </igx-input-group>
+              <igx-input-group type="border" class="first-name">
+                <input type="text" [(ngModel)]="value4" placeholder="e.g. Kotecha" required="true" igxInput #igxInput1="igxInput" />
+                <label igxLabel>Last Name</label>
+                @if (!igxInput1.isValid && igxInput1.nativeElement.validity.valueMissing) {
+                  <igx-hint>This field is required</igx-hint>
+                }
+              </igx-input-group>
+            </div>
+            <igx-input-group type="border" class="user-input">
+              <igx-prefix>
+                <igx-icon class="icon_5">
+                  mail
+                </igx-icon>
+              </igx-prefix>
+              <input type="email" [(ngModel)]="value5" placeholder="e.g. aagamkotecha42@gmail.com" required="true" igxInput #igxInput2="igxInput" />
+              <label igxLabel>Gmail / Contact Email</label>
+              @if (!igxInput2.isValid && igxInput2.nativeElement.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-input-group type="border" class="user-input">
+              <igx-prefix>
+                <igx-icon class="icon_5">
+                  phone
+                </igx-icon>
+              </igx-prefix>
+              <input type="tel" [(ngModel)]="value6" placeholder="e.g. +91 98765 43210" required="true" igxInput #igxInput3="igxInput" />
+              <label igxLabel>Mobile Number</label>
+              @if (!igxInput3.isValid && igxInput3.nativeElement.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <p class="ig-typography__caption text">
+              Our engineering desk will evaluate model geometry, calculate filament consumption, and respond with official slicing feedback and invoice confirmation.
+            </p>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="flat" type="button" (click)="submit3DPrintRequestFileDispatch.toggle()" class="cancel">
+            Cancel
+          </button>
+          <button igxButton="contained" type="button" (click)="submit3DPrintRequestFileDispatch.toggle()" class="confirm-launch-email">
+            <igx-icon class="icon_2">
+              outgoing_mail
+            </igx-icon>
+            <span>Confirm &amp; Launch Email</span>
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-snackbar actionText="OK" [displayTime]="5000" (clicked)="snackbar.toggle()" #snackbar class="snackbar">
+        Print request logged. Please attach your 3D files to aagamkotecha42&#64;gmail.com.
+      </igx-snackbar>
+    </div>
+  </div>
+</div>

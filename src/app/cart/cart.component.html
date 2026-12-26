@@ -1,0 +1,748 @@
+<div class="column-layout placeholder-cart">
+  <div class="row-layout row-layout_1">
+    <div class="column-layout column-layout_1">
+      <div class="column-layout order-summary-list">
+        <div class="column-layout column-layout_2">
+          <h4 class="content">
+            Shopping Cart &amp; Hardware Dispatch
+          </h4>
+          <p class="content">
+            Review selected 3D printers, DIY robotics modules, filament materials, and custom STL print jobs.
+          </p>
+        </div>
+        <div class="row-layout row-layout_2">
+          <igx-badge type="info" value="4 Items Configured" class="items-configured"></igx-badge>
+          <igx-badge value="Print Service: aagamkotecha42@gmail.com" class="items-configured"></igx-badge>
+          <igx-badge type="success" value="Standard Freight Available" class="items-configured"></igx-badge>
+        </div>
+        <div class="row-layout row-layout_3">
+          <igx-icon class="icon">
+            info
+          </igx-icon>
+          <p class="ig-typography__body-2 only-prepaid-orders">
+            Only Prepaid Orders
+          </p>
+        </div>
+        <igx-list class="list">
+          <igx-list-item [selected]="this.listSelectedItem != null && this.listSelectedItem === '0'" (click)="listSelectedItem = '0'">
+            <span igxListThumbnail>
+              <igx-avatar shape="rounded" class="avatar avatar_3">
+                <igx-icon class="icon_1">
+                  precision_manufacturing
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Voron 2.4 Pro CoreXY 3D Printer DIY Kit</span>
+            <span igxListLineSubTitle>Print Volume 350x350x350mm • 0.4mm Hardened Nozzle • Stealthburner Toolhead</span>
+            <span igxListLine>
+              <p class="qty-1">
+                $649.00 (Qty: 1)
+              </p>
+            </span>
+            <span igxListAction>
+              <igx-icon class="icon_2">
+                check_circle
+              </igx-icon>
+            </span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.listSelectedItem != null && this.listSelectedItem === '1'" (click)="listSelectedItem = '1'">
+            <span igxListThumbnail>
+              <igx-avatar shape="rounded" class="avatar_1 avatar_1_1">
+                <igx-icon class="icon_3">
+                  smart_toy
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>6-DOF Articulated Robotic Arm DIY Kit with Gripper</span>
+            <span igxListLineSubTitle>ESP32 Controller Board • Metal Gear Coreless Servos • Wireless Telemetry</span>
+            <span igxListLine>
+              <p class="qty-1">
+                $229.00 (Qty: 1)
+              </p>
+            </span>
+            <span igxListAction>
+              <igx-icon class="icon_4">
+                smart_toy
+              </igx-icon>
+            </span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.listSelectedItem != null && this.listSelectedItem === '2'" (click)="listSelectedItem = '2'">
+            <span igxListThumbnail>
+              <igx-avatar shape="rounded" class="avatar_2 avatar_2_1">
+                <igx-icon class="icon_5">
+                  category
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Hyper Speed PLA+ Filament Dual Spool Bundle</span>
+            <span igxListLineSubTitle>1.75mm Diameter • 1kg Tough Black + 1kg Signal White • Vacuum Sealed</span>
+            <span igxListLine>
+              <p class="qty-1">
+                $48.50 (Qty: 2)
+              </p>
+            </span>
+            <span igxListAction>
+              <igx-icon class="icon_6">
+                inventory_2
+              </igx-icon>
+            </span>
+          </igx-list-item>
+          <igx-list-item [selected]="this.listSelectedItem != null && this.listSelectedItem === '3'" (click)="listSelectedItem = '3'">
+            <span igxListThumbnail>
+              <igx-avatar shape="rounded" class="avatar_2 avatar_2_2">
+                <igx-icon class="icon_7">
+                  print
+                </igx-icon>
+              </igx-avatar>
+            </span>
+            <span igxListLineTitle>Custom FDM 3D Printing Service Batch #3D-882</span>
+            <span igxListLineSubTitle>STL File Sent to aagamkotecha42&#64;gmail.com • Carbon Fiber PETG • 0.16mm Layer Height • 25% Infill</span>
+            <span igxListLine>
+              <p class="qty-1">
+                $24.00 (Single Batch)
+              </p>
+            </span>
+            <span igxListAction>
+              <igx-icon class="icon_8">
+                build
+              </igx-icon>
+            </span>
+          </igx-list-item>
+        </igx-list>
+        <div class="row-layout row-layout_3">
+          <igx-icon class="icon_9">
+            email
+          </igx-icon>
+          <p class="ig-typography__body-2 qty-1">
+            Gmail: aagamkotecha42&#64;gmail.com
+          </p>
+        </div>
+        <div class="row-layout row-layout_4">
+          <div class="row-layout row-layout_5">
+            <igx-icon class="icon_2">
+              verified
+            </igx-icon>
+            <p class="ig-typography__body-2 text">
+              All DIY kits include full schematics, firmware G-code, and factory calibrated nozzle assemblies.
+            </p>
+          </div>
+          <div class="row-layout row-layout_6">
+            <p class="content">
+              Hardware Subtotal:
+            </p>
+            <h5 class="h5">
+              $950.50
+            </h5>
+          </div>
+        </div>
+      </div>
+      <div class="column-layout order-summary-list">
+        <div class="column-layout column-layout_2">
+          <h5 class="content">
+            Buyer Contact &amp; Dispatch Details
+          </h5>
+          <p class="ig-typography__body-2 content">
+            Enter your First Name, Last Name, Gmail address, and Mobile Number for dispatch notification, courier tracking, and print job correspondence.
+          </p>
+        </div>
+        <div class="row-layout row-layout_7">
+          <igx-input-group type="border" class="first-name">
+            <igx-prefix>
+              <igx-icon class="icon_10">
+                person
+              </igx-icon>
+            </igx-prefix>
+            <input type="text" [(ngModel)]="buyerFirstName" placeholder="e.g. Aagam" required="true" igxInput #igxInput="igxInput" />
+            <label igxLabel>First Name</label>
+            @if (!igxInput.isValid && igxInput.nativeElement.validity.valueMissing) {
+              <igx-hint>Recipient given name</igx-hint>
+            }
+          </igx-input-group>
+          <igx-input-group type="border" class="first-name">
+            <igx-prefix>
+              <igx-icon class="icon_10">
+                badge
+              </igx-icon>
+            </igx-prefix>
+            <input type="text" [(ngModel)]="buyerLastName" placeholder="e.g. Kotecha" required="true" igxInput #igxInput1="igxInput" />
+            <label igxLabel>Last Name</label>
+            @if (!igxInput1.isValid && igxInput1.nativeElement.validity.valueMissing) {
+              <igx-hint>Recipient surname</igx-hint>
+            }
+          </igx-input-group>
+        </div>
+        <div class="row-layout row-layout_7">
+          <igx-input-group type="border" class="first-name">
+            <igx-prefix>
+              <igx-icon class="icon_10">
+                mail
+              </igx-icon>
+            </igx-prefix>
+            <input type="email" [(ngModel)]="buyerEmail" placeholder="e.g. yourname@gmail.com" required="true" igxInput #igxInput2="igxInput" />
+            <label igxLabel>Gmail / Email Address</label>
+            @if (!igxInput2.isValid && igxInput2.nativeElement.validity.valueMissing) {
+              <igx-hint>This field is required</igx-hint>
+            }
+          </igx-input-group>
+          <igx-input-group type="border" class="first-name">
+            <igx-prefix>
+              <igx-icon class="icon_10">
+                phone_android
+              </igx-icon>
+            </igx-prefix>
+            <input type="tel" [(ngModel)]="buyerPhone" placeholder="e.g. +91 98765 43210" required="true" igxInput #igxInput3="igxInput" />
+            <label igxLabel>Mobile Number</label>
+            @if (!igxInput3.isValid && igxInput3.nativeElement.validity.valueMissing) {
+              <igx-hint>This field is required</igx-hint>
+            }
+          </igx-input-group>
+        </div>
+        <div class="row-layout row-layout_7">
+          <igx-input-group type="border" class="shipping-street-address">
+            <igx-prefix>
+              <igx-icon class="icon_10">
+                local_shipping
+              </igx-icon>
+            </igx-prefix>
+            <input type="text" [(ngModel)]="value" placeholder="Building / Flat No., Street, Tech Hub, Area" required="true" igxInput #igxInput4="igxInput" />
+            <label igxLabel>Shipping Street Address</label>
+            @if (!igxInput4.isValid && igxInput4.nativeElement.validity.valueMissing) {
+              <igx-hint>Precise location for robotics hardware freight</igx-hint>
+            }
+          </igx-input-group>
+          <igx-input-group type="border" class="city-postal-code">
+            <igx-prefix>
+              <igx-icon class="icon_10">
+                location_city
+              </igx-icon>
+            </igx-prefix>
+            <input type="text" [(ngModel)]="value1" placeholder="e.g. Mumbai 400001" required="true" igxInput #igxInput5="igxInput" />
+            <label igxLabel>City &amp; Postal Code</label>
+            @if (!igxInput5.isValid && igxInput5.nativeElement.validity.valueMissing) {
+              <igx-hint>Delivery hub &amp; PIN</igx-hint>
+            }
+          </igx-input-group>
+        </div>
+        <div class="row-layout row-layout_8">
+          <div class="row-layout row-layout_5">
+            <igx-icon class="icon_11">
+              info
+            </igx-icon>
+            <p class="ig-typography__caption content">
+              Your details are encrypted and utilized solely for shipping dispatch and print job confirmation.
+            </p>
+          </div>
+          <button igxButton="flat" type="button" class="clear-contact-info">
+            <igx-icon class="icon_12">
+              refresh
+            </igx-icon>
+            <span>Clear Contact Info</span>
+          </button>
+        </div>
+      </div>
+      <div class="column-layout purchase-review-and-buy">
+        <div class="column-layout column-layout_2">
+          <h5 class="content">
+            Purchase Review &amp; Order Verification
+          </h5>
+          <p class="ig-typography__body-2 content">
+            Verify your buyer information and finalized billing schedule before triggering carrier dispatch.
+          </p>
+        </div>
+        <div class="row-layout row-layout_9">
+          <igx-card class="buyer-dispatch-profile">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Buyer Dispatch Profile
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Recipient information for carrier consignment
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_3">
+                <div class="column-layout column-layout_4">
+                  <p class="ig-typography__overline content">
+                    Recipient Full Name
+                  </p>
+                  <div class="row-layout row-layout_10">
+                    <p class="content">
+                      {{ buyerFirstName }}
+                    </p>
+                    <p class="content">
+                      Body 1
+                    </p>
+                    <p class="content">
+                      {{ buyerLastName }}
+                    </p>
+                  </div>
+                </div>
+                <div class="column-layout column-layout_4">
+                  <p class="ig-typography__overline content">
+                    Gmail / Notification Email
+                  </p>
+                  <p class="text_1">
+                    {{ buyerEmail }}
+                  </p>
+                </div>
+                <div class="column-layout column-layout_4">
+                  <p class="ig-typography__overline content">
+                    Mobile Contact Number
+                  </p>
+                  <p class="content">
+                    {{ buyerPhone }}
+                  </p>
+                </div>
+                <div class="row-layout row-layout_11">
+                  <igx-icon class="icon_13">
+                    mark_email_read
+                  </igx-icon>
+                  <p class="ig-typography__caption text_2">
+                    STL Print Files associated with: aagamkotecha42&#64;gmail.com
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="buyer-dispatch-profile">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Order Totals &amp; Settlement
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Itemized charge summary and payment gateway
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_5">
+                <div class="row-layout row-layout_12">
+                  <p class="ig-typography__body-2 text">
+                    Hardware &amp; Kits Subtotal
+                  </p>
+                  <p class="content">
+                    $950.50
+                  </p>
+                </div>
+                <div class="row-layout row-layout_12">
+                  <p class="ig-typography__body-2 text">
+                    Insured Freight &amp; Foam Packaging
+                  </p>
+                  <p class="content">
+                    $18.00
+                  </p>
+                </div>
+                <div class="row-layout row-layout_12">
+                  <p class="ig-typography__body-2 text">
+                    GST / Tech Hardware Surcharge (8%)
+                  </p>
+                  <p class="content">
+                    $77.48
+                  </p>
+                </div>
+                <div class="row-layout row-layout_13">
+                  <h6 class="content">
+                    Final Total Amount
+                  </h6>
+                  <h5 class="h5">
+                    $1,045.98
+                  </h5>
+                </div>
+                <div class="column-layout column-layout_6">
+                  <button igxButton="contained" type="button" (click)="orderConfirmationReceipt.toggle()" class="buy-now">
+                    <igx-icon class="icon_3">
+                      shopping_bag
+                    </igx-icon>
+                    <span>Buy Now</span>
+                  </button>
+                  <button igxButton="outlined" type="button" [routerLink]="[`/shop`]" class="continue-shopping">
+                    <igx-icon class="icon_14">
+                      storefront
+                    </igx-icon>
+                    <span>Continue Shopping</span>
+                  </button>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+      <igx-dialog [closeOnOutsideSelect]="true" #orderConfirmationReceipt class="order-confirmation-receipt">
+        <igx-dialog-title>
+          Order Confirmation &amp; Receipt
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_3">
+            <p class="text_3">
+              Thank you for ordering with our 3D Printing &amp; Robotics Hub. Your dispatch invoice #ROBO-3D-9482 has been generated.
+            </p>
+            <div class="column-layout row-layout_14">
+              <div class="row-layout row-layout_15">
+                <p class="text_3">
+                  Total Amount Payable:
+                </p>
+                <p class="qty-1">
+                  $1,045.98
+                </p>
+              </div>
+              <div class="row-layout row-layout_15">
+                <p class="ig-typography__caption text">
+                  Dispatch Mobile &amp; Gmail:
+                </p>
+                <p class="ig-typography__caption text">
+                  SMS OTP &amp; Email receipt will be sent
+                </p>
+              </div>
+              <div class="row-layout row-layout_15">
+                <p class="ig-typography__caption text">
+                  Print Service Inbox:
+                </p>
+                <p class="ig-typography__caption aagamkotecha-4-2gmailcom">
+                  aagamkotecha42&#64;gmail.com
+                </p>
+              </div>
+            </div>
+            <p class="ig-typography__caption content">
+              Couriers will provide real-time GPS tracking. For STL custom prints, slicing verification starts within 2 business hours.
+            </p>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="flat" type="button" (click)="orderConfirmationReceipt.toggle()" class="review-order">
+            Review Order
+          </button>
+          <button igxButton="contained" type="button" (click)="orderConfirmationReceipt.toggle()" class="complete-order">
+            Complete Order
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-snackbar actionText="View Tracking" [displayTime]="5000" (clicked)="snackbar.toggle()" #snackbar class="snackbar">
+        Order placed successfully! Tracking link sent to your mobile and email.
+      </igx-snackbar>
+      <div class="column-layout order-summary-list">
+        <div class="column-layout column-layout_2">
+          <div class="row-layout row-layout_8">
+            <div class="column-layout printer-title-text-group">
+              <h3 class="content">
+                ROBO RUN – 3D PRINTER PRICE LIST
+              </h3>
+              <p class="ig-typography__body-2 text">
+                Learn, Build and Enjoy Robotics! Verified equipment catalog across entry-level to industrial fabrication tiers.
+              </p>
+            </div>
+            <div class="row-layout printer-catalog-action-row">
+              <igx-badge type="info" value="29 Models Listed" class="items-configured"></igx-badge>
+              <button igxButton="outlined" type="button" (click)="printerPriceAdvisoryBanner.toggle()" class="toggle-printer-banner-btn">
+                <igx-icon class="icon_14">
+                  info
+                </igx-icon>
+                <span>Pricing &amp; Safety Notice</span>
+              </button>
+              <button igxButton="contained" type="button" (click)="printerConsultationDialog.toggle()" class="open-consultation-dialog-btn">
+                <igx-icon class="icon_1">
+                  contact_support
+                </igx-icon>
+                <span>Inquire Availability</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <igx-banner #printerPriceAdvisoryBanner class="printer-price-advisory-banner">
+          <p>
+            Robo Run Notice: Final prices include an additional ₹99 fee. Estimated retail pricing is subject to supplier variability. Confirm availability, shipping, and warranty before order finalization. Resin printers require appropriate adult supervision and safe ventilation.
+          </p>
+          <igx-banner-actions>
+            <button igxButton="flat" type="button" (click)="printerPriceAdvisoryBanner.toggle()" class="printer-banner-dismiss-btn">
+              Acknowledge
+            </button>
+          </igx-banner-actions>
+          <igx-icon class="icon_8">
+            warning
+          </igx-icon>
+        </igx-banner>
+        <div class="row-layout row-layout_7">
+          <div class="column-layout cat-card-budget">
+            <div class="row-layout row-layout_3">
+              <igx-avatar shape="rounded" class="cat-budget-avatar cat-budget-avatar_1">
+                <igx-icon class="icon_1">
+                  school
+                </igx-icon>
+              </igx-avatar>
+              <p class="ig-typography__subtitle-1 content">
+                1. Budget &amp; Beginner
+              </p>
+            </div>
+            <p class="text_1">
+              From ₹15,098 – ₹32,098
+            </p>
+            <p class="ig-typography__body-2 text">
+              8 FDM models including Kobra 2 Neo, Ender-3 V3 series, and Bambu A1 Mini.
+            </p>
+          </div>
+          <div class="column-layout cat-card-budget">
+            <div class="row-layout row-layout_3">
+              <igx-avatar shape="rounded" class="cat-budget-avatar cat-budget-avatar_2">
+                <igx-icon class="icon_1">
+                  precision_manufacturing
+                </igx-icon>
+              </igx-avatar>
+              <p class="ig-typography__subtitle-1 content">
+                2. Mid-Range FDM
+              </p>
+            </div>
+            <p class="text_1">
+              From ₹29,971 – ₹85,598
+            </p>
+            <p class="ig-typography__body-2 text">
+              8 high-speed units including Neptune 4 Max/Plus, SPARKX i7, and P2S Combo.
+            </p>
+          </div>
+          <div class="column-layout cat-card-budget">
+            <div class="row-layout row-layout_3">
+              <igx-avatar shape="rounded" class="cat-budget-avatar cat-budget-avatar_3">
+                <igx-icon class="icon_1">
+                  science
+                </igx-icon>
+              </igx-avatar>
+              <p class="ig-typography__subtitle-1 content">
+                3. Resin 3D Printers
+              </p>
+            </div>
+            <p class="text_1">
+              From ₹15,898 – ₹61,098
+            </p>
+            <p class="ig-typography__body-2 text">
+              6 SLA/MSLA models: Mars 5 Ultra, Saturn 3/4 Ultra, Mono M7, HALOT series.
+            </p>
+          </div>
+          <div class="column-layout cat-card-budget">
+            <div class="row-layout row-layout_3">
+              <igx-avatar shape="rounded" class="cat-budget-avatar cat-budget-avatar_4">
+                <igx-icon class="icon_1">
+                  factory
+                </igx-icon>
+              </igx-avatar>
+              <p class="ig-typography__subtitle-1 content">
+                4. Advanced &amp; Pro
+              </p>
+            </div>
+            <p class="text_1">
+              From ₹60,098 – ₹8,00,099
+            </p>
+            <p class="ig-typography__body-2 text">
+              7 industrial machines: K1 Max, Bambu H2D Combo, OrangeStorm Giga, Guider 3.
+            </p>
+          </div>
+        </div>
+        <div class="row-layout row-layout_2">
+          <p class="text_3">
+            Filter Tiers:
+          </p>
+          <igx-chip class="chip-cat-all">
+            <igx-prefix>
+              <igx-icon class="icon_10">
+                apps
+              </igx-icon>
+            </igx-prefix>
+            All Printers (29)
+          </igx-chip>
+          <igx-chip class="chip-cat-all">
+            <igx-prefix>
+              <igx-icon class="icon_10">
+                school
+              </igx-icon>
+            </igx-prefix>
+            Budget &amp; Beginner FDM (8)
+          </igx-chip>
+          <igx-chip class="chip-cat-all">
+            <igx-prefix>
+              <igx-icon class="icon_10">
+                precision_manufacturing
+              </igx-icon>
+            </igx-prefix>
+            Mid-Range FDM (8)
+          </igx-chip>
+          <igx-chip class="chip-cat-all">
+            <igx-prefix>
+              <igx-icon class="icon_10">
+                science
+              </igx-icon>
+            </igx-prefix>
+            Resin 3D Printers (6)
+          </igx-chip>
+          <igx-chip class="chip-cat-all">
+            <igx-prefix>
+              <igx-icon class="icon_10">
+                factory
+              </igx-icon>
+            </igx-prefix>
+            Advanced &amp; Pro (7)
+          </igx-chip>
+        </div>
+        <div class="row-layout printer-repeater-container-row">
+          @for (item of roboRun3dPrinterCatalogThreeDPrinters; track item) {
+            <igx-card class="printer-product-card">
+              <igx-card-media height="200px">
+                <img [src]="item.imageUrl" alt="" class="image" />
+              </igx-card-media>
+              <igx-card-header>
+                <h3 igxCardHeaderTitle>
+                  {{ item.title }}
+                </h3>
+                <h5 igxCardHeaderSubtitle>
+                  {{ item.category }}
+                </h5>
+              </igx-card-header>
+              <igx-card-content>
+                <div class="column-layout printer-card-details-col">
+                  <div class="row-layout printer-brand-status-row">
+                    <div class="row-layout printer-brand-tag">
+                      <p class="ig-typography__caption printer-brand-prefix">
+                        Brand:
+                      </p>
+                      <p class="printer-brand-prefix">
+                        {{ item.brand }}
+                      </p>
+                    </div>
+                    <div class="row-layout printer-stock-status-row">
+                      <igx-icon class="printer-stock-verified-icon">
+                        verified
+                      </igx-icon>
+                      <p class="ig-typography__caption printer-stock-status-text">
+                        Verified
+                      </p>
+                    </div>
+                  </div>
+                  <div class="row-layout printer-pricing-display-row">
+                    <div class="column-layout printer-fee-note-col">
+                      <p class="ig-typography__caption text">
+                        Price (incl. ₹99 fee)
+                      </p>
+                    </div>
+                    <div class="row-layout printer-amount-wrapper">
+                      <p class="printer-rupee-symbol">
+                        ₹
+                      </p>
+                      <p class="printer-rupee-symbol">
+                        {{ item.price }}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </igx-card-content>
+              <igx-card-actions>
+                <ng-container igxStart>
+                  <button igxButton="contained" type="button" (click)="printerConsultationDialog.toggle()" class="printer-quote-inquire-btn">
+                    <igx-icon class="icon_1">
+                      contact_support
+                    </igx-icon>
+                    <span>Inquire Availability</span>
+                  </button>
+                </ng-container>
+                <ng-container igxEnd></ng-container>
+              </igx-card-actions>
+            </igx-card>
+          }
+        </div>
+        <div class="row-layout printer-disclaimer-card-row">
+          <div class="row-layout printer-disclaimer-left-group">
+            <igx-icon class="printer-disclaimer-verified-icon">
+              verified_user
+            </igx-icon>
+            <div class="column-layout printer-disclaimer-text-col">
+              <p class="ig-typography__subtitle-2 content">
+                ROBO RUN – Learn, Build and Enjoy Robotics!
+              </p>
+              <p class="ig-typography__caption text">
+                Note: Prices are estimates based on listed retailer rates and can change. Confirm stock availability, shipping lead time, and warranty terms before purchase. Resin printers require appropriate adult supervision and safe handling.
+              </p>
+            </div>
+          </div>
+          <div class="row-layout printer-disclaimer-right-group">
+            <igx-icon class="printer-surcharge-icon">
+              payments
+            </igx-icon>
+            <p class="ig-typography__body-2 content">
+              Final prices include ₹99 added
+            </p>
+          </div>
+        </div>
+      </div>
+      <igx-dialog [closeOnOutsideSelect]="true" #printerConsultationDialog class="order-confirmation-receipt">
+        <igx-dialog-title>
+          Robo Run 3D Printer Consultation &amp; Inquiry
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout printer-dialog-content-container">
+            <p class="ig-typography__body-2 text">
+              Need stock confirmation, shipping estimates across India, or warranty coverage details? Fill out this consultation form and a Robo Run technical specialist will assist you within 24 hours.
+            </p>
+            <igx-input-group type="box" class="dialog-printer-model-input">
+              <igx-prefix>
+                <igx-icon class="icon_10">
+                  precision_manufacturing
+                </igx-icon>
+              </igx-prefix>
+              <input type="text" [(ngModel)]="value2" placeholder="e.g., Bambu Lab A1 Mini, Creality K1 Max" required="true" igxInput #igxInput6="igxInput" />
+              <label igxLabel>Preferred 3D Printer Model</label>
+              @if (!igxInput6.isValid && igxInput6.nativeElement.validity.valueMissing) {
+                <igx-hint>Enter printer title or SKU</igx-hint>
+              }
+            </igx-input-group>
+            <div class="row-layout dialog-pin-timeframe-row">
+              <igx-input-group type="box" class="dialog-pincode-input">
+                <igx-prefix>
+                  <igx-icon class="icon_10">
+                    location_on
+                  </igx-icon>
+                </igx-prefix>
+                <input type="text" [(ngModel)]="value3" placeholder="e.g., 560001" required="true" igxInput #igxInput7="igxInput" />
+                <label igxLabel>Delivery PIN Code</label>
+                @if (!igxInput7.isValid && igxInput7.nativeElement.validity.valueMissing) {
+                  <igx-hint>6-digit Indian PIN code</igx-hint>
+                }
+              </igx-input-group>
+              <igx-select type="box" placeholder="Select timeframe" class="dialog-shipping-timeframe-select">
+                <igx-prefix>
+                  <igx-icon class="icon_10">
+                    schedule
+                  </igx-icon>
+                </igx-prefix>
+                <igx-select-item value="1">
+                  Immediate (In-Stock Dispatch)
+                </igx-select-item>
+                <igx-select-item value="2">
+                  Within 1-2 Weeks
+                </igx-select-item>
+                <igx-select-item value="3">
+                  Next Month Pre-Order
+                </igx-select-item>
+                <label igxLabel>Required Timeframe</label>
+              </igx-select>
+            </div>
+            <igx-input-group type="box" class="dialog-warranty-questions-textarea">
+              <label igxLabel>Warranty &amp; Technical Support Questions</label>
+              <textarea placeholder="Inquire about official manufacturer warranty, consumable filaments/resins, or Robo Run setup assistance..." igxInput></textarea>
+              <igx-hint>Optional inquiries or specific robotics project requirements</igx-hint>
+            </igx-input-group>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="flat" type="button" (click)="printerConsultationDialog.toggle()" class="review-order">
+            Cancel
+          </button>
+          <button igxButton="contained" type="button" (click)="printerConsultationDialog.toggle()" class="printer-dialog-submit-action">
+            Submit Inquiry
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+    </div>
+  </div>
+</div>
